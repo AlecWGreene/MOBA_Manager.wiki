@@ -5,7 +5,5 @@ The goal of this system will be to transfer the common gameplay model of the MOB
 To translate common Object Oriented Programming principles to Data Oriented Programming, we will use the Def-Spec-Handle paradigm.
 
 **Def:** Defines the object's inherit properties. So similar to static properties, configuration properties, and global variables.
-
 **Spec:** Represents specific instances of the Def. Instance variables, context references, etc.
-
 **Handle:** Represents a reference to a Spec. Usually indexed by an integer, handles will allow different subsystems to modify the same Spec.
