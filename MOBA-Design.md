@@ -22,7 +22,7 @@ In general, most combat interactions will follow the lifecycle:
 
 Characters will be able to apply damage, reduce damage through resistances, and have shields. Character inventory will be capped at 4, with a free vision item. Characters get 1 utility spell to use regardless of character choice.
 
-Character Attributes:
+## Character Attributes
 * Base
   * Health _[0,inf]_
   * MaxHealth _[0,inf]_
@@ -34,17 +34,29 @@ Character Attributes:
 * Survivability  
   * PhysicalResistance _[0,inf]_
   * MagicResistance _[0,inf]_
-  * Tenacity _[0,inf]_
+  * Tenacity _[0,1]_
   * Shield _[0,inf]_
   * HealMultiplier _[0,inf]_
   * DamageMultiplier _[0,inf]_
 * Physical Attacks
   * PhysicalDamage _[0,inf]_
-  * AttackSpeed _[0,inf]_
+  * PhysicalPenetration _[0,inf]_
+  * AttackSpeed _[0,MAX_AttackSpeed]_
   * AttackRange _[0,inf]_ 
+  * Lifesteal _[0,inf]_
 * Abilities
-  * CooldownReduction _[0,MAX_COOLDOWNREDUCTION]_
-  * 
+  * CooldownReduction _[0,MAX_CooldownReduction]_
+  * MagicDamage _[0,inf]_
+  * MagicPenetration _[0,inf]_
+  * MagicVamp _[0,inf]_
+* 
+
+## Character Outline
+
+### Visuals
+To keep rendering simple and fast but communicative, expressive sprites and explicit graphics are possible but not favorable. Ideally, the game will look more like the minimap of a moba, so characters might be represented by static portraits with a directional arrow for facing direction, level indicator, and health/resource bars. 
+
+### Character Features
 
 # Non-Committed Design Features
 
