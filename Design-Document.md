@@ -1,5 +1,3 @@
-# MOBA_Manager Design Document
-
 ## Overview
 This project seeks to emulate games like Football Manager but for MOBAs. Since this is a personal project, we'll tighten the scope to focus just on the actual simulation of the game using intelligent agents. The premise of the game will be to simulate competitive MOBA environments from the perspective of a coach watching a match.
 
