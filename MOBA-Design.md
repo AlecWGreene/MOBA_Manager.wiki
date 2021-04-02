@@ -49,7 +49,6 @@ Characters will be able to apply damage, reduce damage through resistances, and 
   * MagicDamage _[0,inf]_
   * MagicPenetration _[0,inf]_
   * MagicVamp _[0,inf]_
-* 
 
 ## Character Outline
 
