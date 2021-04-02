@@ -10,4 +10,11 @@ Characters: Gods and Heroes
 ## Combat system
 
 ### Combat design
-Split types of damage into 3 categories: Pierce, Slash, Impact. 
+Split types of damage into 3 categories: Physical, Magic. 
+
+In general, most combat interactions will follow the lifecycle:
+* Cast: Ability has begun activation
+* Execution: Execute ability actions
+  * Hitbox Trace: Spawns an invisible object to compare collisions against and apply effects
+  * Move Character: Dashes/Teleports etc
+  * Apply Effects: Modify attributes and interact with current actions/effects
