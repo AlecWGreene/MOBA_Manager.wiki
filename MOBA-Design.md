@@ -57,6 +57,8 @@ Characters will be able to apply damage, reduce damage through resistances, and 
 To keep rendering simple and fast but communicative, expressive sprites and explicit graphics are possible but not favorable. Ideally, the game will look more like the minimap of a moba, so characters might be represented by static portraits with a directional arrow for facing direction, level indicator, and health/resource bars. 
 
 ### Character Features
+#### Abilities
+Each character will 3 skills; 2 combat skills and an ultimate. The basic attack will be setup as an ability of its own, as will the blessing ability. Characters will move by selecting a location, instantly rotating towards it, then proceeding to move in that direction.
 
 # Non-Committed Design Features
 
