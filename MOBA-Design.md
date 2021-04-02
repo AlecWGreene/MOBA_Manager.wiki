@@ -25,8 +25,10 @@ Characters will be able to apply damage, reduce damage through resistances, and 
 ## Character Attributes
 * Base
   * Health _[0,inf]_
+  * HealthRegen _[0,inf]_
   * MaxHealth _[0,inf]_
   * Resource _[0,inf]_
+  * ResourceRegen _[0,inf]_
   * MaxResource _[0,inf]_
   * BaseSize
   * Size _[0,inf]_
