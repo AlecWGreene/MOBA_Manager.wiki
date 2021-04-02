@@ -41,3 +41,19 @@ struct DogHandle
     DogSpec spec;
 }
 ```
+
+Similar to the GAS framework from Unreal Engine, the system will be designed to modify attributes through effects applied by abilities. This framework can be simplified by removing replication logic, specialized by focusing on abilities that are casted from specific characters, and optimized by translating the architecture to ECS.
+
+Thus, we will define 
+
+## Abilities
+
+* Attribute
+  * Def
+    * LowerBound: float
+    * UpperBound: float
+  * Spec
+    * BaseValue: float
+    * CurrentValue: float
+    * IncreasePerLevel: float
+    * InitialValue: float
