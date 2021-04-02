@@ -1,4 +1,4 @@
-## Overview
+# Overview
 This project seeks to emulate games like Football Manager but for MOBAs. Since this is a personal project, we'll tighten the scope to focus just on the actual simulation of the game using intelligent agents. The premise of the game will be to simulate competitive MOBA environments from the perspective of a coach watching a match.
 
 **Premise:** User plays as a coach of a MOBA esports team
@@ -22,15 +22,15 @@ This project seeks to emulate games like Football Manager but for MOBAs. Since t
 * Combine multiple AI architectures to create layered AI systems
 * Use utility theory to allow dynamic context evaluation
 
-## Gameplay Loop
+# Gameplay Loop
 
-## Game Design
+# Game Design
 
 The game will be themed around mythical creatures/figures, with a greco-roman concentration but limited direct references.
 
-## Code Systems
+# Code Systems
 
-### System Enumeration
+## System Enumeration
 * MOBA
   * Combat
   * Manager
