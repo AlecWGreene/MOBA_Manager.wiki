@@ -37,6 +37,9 @@ The game will be themed around mythical creatures/figures, with a greco-roman co
   * Combat
   * Manager
 * AI
+  * Towers
+  * Minions
+  * Agents
 * Rendering
   * Map Geometry
   * Agents
