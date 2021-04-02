@@ -60,6 +60,8 @@ To keep rendering simple and fast but communicative, expressive sprites and expl
 #### Abilities
 Each character will 3 skills; 2 combat skills and an ultimate. The basic attack will be setup as an ability of its own, as will the blessing ability. Characters will move by selecting a location, instantly rotating towards it, then proceeding to move in that direction.
 
+**Blessing Abilities:** Smite (Zeus), Teleport (Hades), Heal (Poseidon)
+
 # Non-Committed Design Features
 
 * Character Setup
