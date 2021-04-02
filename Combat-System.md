@@ -34,6 +34,7 @@ struct DogSpec
     Color eyeColor;
 }
 
+// represents a dog instance, so that dogs with identical data can be differentiated besides comparing addresses
 struct DogHandle
 {
     int handle;
