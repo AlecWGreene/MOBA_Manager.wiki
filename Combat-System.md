@@ -17,14 +17,19 @@ struct DogDef
     static string SpeciesFamily = "Canine";
     static int DogCount = 0;
 
-    string BreedName;
+    string breedName;
     Color furColor;
-    Color eyeColor;
 }
 
 // Represents data specific to instances of the def
 struct DogSpec
 {
+    DogDef def;
+
+    string breedName;
+    string name;
+    int age;
+
     Color furColor;
     Color eyeColor;
 }
@@ -32,7 +37,6 @@ struct DogSpec
 struct DogHandle
 {
     int handle;
-    DogDef def;
     DogSpec spec;
 }
 ```
