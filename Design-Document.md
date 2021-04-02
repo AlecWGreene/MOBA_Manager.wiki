@@ -1,6 +1,6 @@
 # MOBA_Manager Design Document
 
-# Overview
+## Overview
 This project seeks to emulate games like Football Manager but for MOBAs. Since this is a personal project, we'll tighten the scope to focus just on the actual simulation of the game using intelligent agents. The premise of the game will be to simulate competitive MOBA environments from the perspective of a coach watching a match.
 
 **Premise:** User plays as a coach of a MOBA esports team
@@ -23,3 +23,11 @@ This project seeks to emulate games like Football Manager but for MOBAs. Since t
 * Use Unity DOTS to facilitate efficient code architecture and run complex systems very quickly
 * Combine multiple AI architectures to create layered AI systems
 * Use utility theory to allow dynamic context evaluation
+
+## Gameplay Loop
+
+## Code Systems
+
+### System Enumeration
+* Combat
+* Rendering
