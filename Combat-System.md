@@ -5,7 +5,34 @@ The goal of this system will be to transfer the common gameplay model of the MOB
 To translate common Object Oriented Programming principles to Data Oriented Programming, we will use the Def-Spec-Handle paradigm.
 
 **Def:** Represents the information necessary to create or instantiate an object.  
-**Spec:** Represents a set of values to be used to instantiate a Def into a handle
+**Spec:** Represents a set of values to be used to instantiate a Def into a handle.  
 **Handle:** Represents an instantiated Def. Usually indexed by an integer, handles will allow different subsystems to modify the same object by requesting the data container directly.  
 
-Example:
+Consider the following example
+
+```CS
+// Represent things that are persistent across instantiations
+struct DogDef
+{
+    static string SpeciesFamily = "Canine";
+    static int DogCount = 0;
+
+    string BreedName;
+    Color furColor;
+    Color eyeColor;
+}
+
+// Represents data specific to instances of the def
+struct DogSpec
+{
+    Color furColor;
+    Color eyeColor;
+}
+
+struct DogHandle
+{
+    int handle;
+    DogDef def;
+    DogSpec spec;
+}
+```
