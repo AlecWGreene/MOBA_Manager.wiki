@@ -10,3 +10,4 @@ Characters: Gods and Heroes
 ## Combat system
 
 ### Combat design
+Split types of damage into 3 categories: Pierce, Slash, Impact. 
