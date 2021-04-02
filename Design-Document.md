@@ -26,8 +26,19 @@ This project seeks to emulate games like Football Manager but for MOBAs. Since t
 
 ## Gameplay Loop
 
+## Game Design
+
+The game will be themed around mythical creatures/figures, with a greco-roman concentration but limited direct references.
+
 ## Code Systems
 
 ### System Enumeration
-* Combat
-** Rendering
+* MOBA
+  * Combat
+  * Manager
+* AI
+* Rendering
+  * Map Geometry
+  * Agents
+  * Projectiles
+  * VFX
