@@ -30,4 +30,4 @@ This project seeks to emulate games like Football Manager but for MOBAs. Since t
 
 ### System Enumeration
 * Combat
-* Rendering
+** Rendering
