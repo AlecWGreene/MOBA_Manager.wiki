@@ -13,6 +13,7 @@ Characters: Gods and Heroes
 Split types of damage into 3 categories: Physical, Magic. 
 
 In general, most combat interactions will follow the lifecycle:
+* **Check Availability**: Compare resource cost, cooldown, targets, preconditions, etc
 * **Cast:** Ability has begun activation
 * **Execution:** Execute ability actions
   * **Hitbox Trace:** Spawns an invisible object to compare collisions against and apply effects
