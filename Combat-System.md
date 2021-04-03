@@ -52,8 +52,9 @@ Thus, we will define
   * Def
     * LowerBound: float
     * UpperBound: float
-  * Spec
-    * BaseValue: float
-    * CurrentValue: float
     * IncreasePerLevel: float
     * InitialValue: float
+  * Spec
+    * SpecHandle: int
+    * BaseValue: float
+    * CurrentValue: float
