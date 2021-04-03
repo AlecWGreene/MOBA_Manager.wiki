@@ -20,12 +20,18 @@ struct WeaponDef
     float durability;
 }
 
-// Represents an instance of a weapons
+// Represents an instance of a weapon
 struct WeaponSpec
 {
     WeaponDef def;
     float degradation;
     int handle;
+}
+
+// Wrapper for the spec handle to allow polymorphism
+struct WeaponHandle
+{
+    int value;
 }
 ```
 
@@ -34,9 +40,15 @@ Similar to the GAS framework from Unreal Engine, the system will be designed to 
 Thus, we will define 
 
 ## Abilities
-
-* Attribute
+* Tag
+  * Id: int
+  * Name: string
+* TagSet
+  * Members: Map<Tag, int>
+* CombatAttribute
   * Def
+    * Name: string
+    * IdTag: Tag
     * LowerBound: float
     * UpperBound: float
     * IncreasePerLevel: float
@@ -45,3 +57,33 @@ Thus, we will define
     * SpecHandle: int
     * BaseValue: float
     * CurrentValue: float
+* CombatAttributeModifier
+  * Def
+    * TargetAttribute: Tag
+    * RequiredAttributes: List<Tag>
+  * Spec
+    * CapturedAttributes: Map<Tag, float>
+    * CaptureAttributes(CombatAttributeSet): void
+    * CalculateMagnitude(): float
+* EffectContext
+    * Instigator: Character
+    * Target: Character
+    * SourceLocation: float3
+    * TargetLocation: float3
+    * SourceAbility: CombatAbilityHandle
+    * Spec: CombatEffectSpec
+* Effect
+  * Def
+    * Modifiers: List<CombatAttributeModifier>
+    * DurationType: Instant, Duration, Infinite
+    * EffectTags: TagSet
+    * EffectRequiredTags: TagSet
+    * EffectBlockingTags: TagSet
+    * EffectGrantedTags: TagSet
+    * SourceRequiredTags: TagSet
+    * SourceBlockingTags: TagSet
+  * Spec
+    * Context: CombatEffectContext
+    * Duration: float
+* Ability
+  *
