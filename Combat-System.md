@@ -45,6 +45,7 @@ Thus, we will define
   * Name: string
 * TagSet
   * Members: Map<Tag, int>
+---------------------------------------------
 * CombatAttribute
   * Def
     * Name: string
@@ -62,9 +63,11 @@ Thus, we will define
     * TargetAttribute: Tag
     * RequiredAttributes: List<Tag>
   * Spec
+    * RequiredAttributes: List<Tag>
     * CapturedAttributes: Map<Tag, float>
     * CaptureAttributes(CombatAttributeSet): void
     * CalculateMagnitude(): float
+---------------------------------------------
 * EffectContext
     * Instigator: Character
     * Target: Character
@@ -82,8 +85,30 @@ Thus, we will define
     * EffectGrantedTags: TagSet
     * SourceRequiredTags: TagSet
     * SourceBlockingTags: TagSet
+    * TransientRequiredTags: TagSet
+    * TransientBlockingTags: TagSet
+    * ClearEffectsWithTags: TagSet
   * Spec
     * Context: CombatEffectContext
     * Duration: float
+    * EffectTags: TagSet
+    * EffectRequiredTags: TagSet
+    * EffectBlockingTags: TagSet
+    * EffectGrantedTags: TagSet
+    * SourceRequiredTags: TagSet
+    * SourceBlockingTags: TagSet
+    * TransientRequiredTags: TagSet
+    * TransientBlockingTags: TagSet
+    * ClearEffectsWithTags: TagSet
+---------------------------------------------
 * Ability
-  *
+  * Def
+    * AbilityTags: TagSet
+    * GrantedTags: TagSet
+    * CancelAbilitiesWithTags: TagSet
+    * BlockAbilitiesWithTags: TagSet
+    * CastRequiredTags: TagSet
+    * CastBlockingTags: TagSet
+    * 
+  * Spec
+    *
