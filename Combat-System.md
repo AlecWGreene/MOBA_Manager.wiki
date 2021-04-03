@@ -27,12 +27,6 @@ struct WeaponSpec
     float degradation;
     int handle;
 }
-
-// Represents a pointer to a weapon instance
-struct WeaponHandle
-{
-    int handle;
-}
 ```
 
 Similar to the GAS framework from Unreal Engine, the system will be designed to modify attributes through effects applied by abilities. This framework can be simplified by removing replication logic, specialized by focusing on abilities that are casted from specific characters, and optimized by translating the architecture to ECS.
