@@ -12,33 +12,26 @@ Consider the following example
 
 ```CS
 // Represent things that are persistent across instantiations
-struct DogDef
+struct WeaponDef
 {
-    static string SpeciesFamily = "Canine";
-    static int DogCount = 0;
-
-    string breedName;
-    Color furColor;
-}
-
-// Represents data specific to instances of the def
-struct DogSpec
-{
-    DogDef def;
-
-    string breedName;
     string name;
-    int age;
-
-    Color furColor;
-    Color eyeColor;
+    float goldCost;
+    float damage;
+    float durability;
 }
 
-// represents a dog instance, so that dogs with identical data can be differentiated besides comparing addresses
-struct DogHandle
+// Represents an instance of a weapons
+struct WeaponSpec
+{
+    WeaponDef def;
+    float degradation;
+    int handle;
+}
+
+// Represents a pointer to a weapon instance
+struct WeaponHandle
 {
     int handle;
-    DogSpec spec;
 }
 ```
 
