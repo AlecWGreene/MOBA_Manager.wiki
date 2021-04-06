@@ -68,14 +68,15 @@ Thus, we will define
     * CaptureAttributes(CombatAttributeSet): void
     * CalculateMagnitude(): float
 ---------------------------------------------
-* EffectContext
+* CombatEffectContext
     * Instigator: Character
     * Target: Character
     * SourceLocation: float3
     * TargetLocation: float3
     * SourceAbility: CombatAbilityHandle
     * Spec: CombatEffectSpec
-* Effect
+    * Magnitude: float
+* CombatEffect
   * Def
     * Modifiers: List<CombatAttributeModifier>
     * DurationType: Instant, Duration, Infinite
@@ -101,6 +102,31 @@ Thus, we will define
     * TransientBlockingTags: TagSet
     * ClearEffectsWithTags: TagSet
 ---------------------------------------------
+* CombatAbilityTargetType
+  * Single target
+  * Multi Target
+  * Area of Effect
+  * Chain
+* CombatAbilityCastType
+  * Location
+  * Target
+  * Direction
+  * None
+* CombatAbilityTaskDelegate
+  * Subscribers: List<delegate>
+* CombatAbilityTask
+  * Def
+    * EventList: Map<string, CombatAbilityTaskDelegate>
+  * Spec
+    * TimeElapsed: float
+    * TaskState: Idle, Running, Completed
+  * Variations
+    * WaitForTime
+    * Hitbox Trace
+    * Move Character
+    * Spawn Projectile
+    * Apply Effect
+    * Teleport Player
 * Ability
   * Def
     * AbilityTags: TagSet
@@ -109,6 +135,16 @@ Thus, we will define
     * BlockAbilitiesWithTags: TagSet
     * CastRequiredTags: TagSet
     * CastBlockingTags: TagSet
-    * 
+    * SourceRequiredTags: TagSet
+    * SourceBlockingTags: TagSet
+    * TargetRequiredTags: TagSet
+    * TargetBlockingTags: TagSet
+    * Cooldown: float
+    * CostEffect: CombatEffect
+    * Payload: List<CombatEffect>
+    * ExecutionGraph: Graph<CombatAbilityTask>
   * Spec
-    *
+    * Cooldown: float
+    * CostMagnitude: float
+    * 
+---------------------------------------------
