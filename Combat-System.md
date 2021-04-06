@@ -44,7 +44,7 @@ Thus, we will define
   * Id: int
   * Name: string
 * TagSet
-  * Members: Map<Tag, int>
+  * Members: Map\<Tag, int\>
 ---------------------------------------------
 * CombatAttribute
   * Def
@@ -61,10 +61,10 @@ Thus, we will define
 * CombatAttributeModifier
   * Def
     * TargetAttribute: Tag
-    * RequiredAttributes: List<Tag>
+    * RequiredAttributes: List\<Tag\>
   * Spec
-    * RequiredAttributes: List<Tag>
-    * CapturedAttributes: Map<Tag, float>
+    * RequiredAttributes: List\<Tag\>
+    * CapturedAttributes: Map\<Tag, float\>
     * CaptureAttributes(CombatAttributeSet): void
     * CalculateMagnitude(): float
 ---------------------------------------------
@@ -78,7 +78,7 @@ Thus, we will define
     * Magnitude: float
 * CombatEffect
   * Def
-    * Modifiers: List<CombatAttributeModifier>
+    * Modifiers: List\<CombatAttributeModifier\>
     * DurationType: Instant, Duration, Infinite
     * EffectTags: TagSet
     * EffectRequiredTags: TagSet
@@ -113,10 +113,12 @@ Thus, we will define
   * Direction
   * None
 * CombatAbilityTaskDelegate
-  * Subscribers: List<delegate>
+  * parameters: List<Object>
+  * 
+  *
 * CombatAbilityTask
   * Def
-    * EventList: Map<string, CombatAbilityTaskDelegate>
+    * EventList: Map\<string, CombatAbilityTaskDelegate\>
   * Spec
     * TimeElapsed: float
     * TaskState: Idle, Running, Completed
@@ -142,8 +144,8 @@ Thus, we will define
     * TargetBlockingTags: TagSet
     * Cooldown: float
     * CostEffect: CombatEffect
-    * Payload: List<CombatEffect>
-    * ExecutionGraph: Graph<CombatAbilityTask>
+    * Payload: List\<CombatEffect\>
+    * ExecutionGraph: Graph\<CombatAbilityTask\>
   * Spec
     * Cooldown: float
     * CostMagnitude: float
@@ -153,11 +155,11 @@ Thus, we will define
     * isOnCooldown: bool
 * CombatAbilityKit
   * BasicAttack: CombatAbilitySpec
-  * CoreAbilities: List<CombatAbilitySpec>
+  * CoreAbilities: List\<CombatAbilitySpec\>
   * Blessing: CombatAbilitySpec
 ---------------------------------------------
 * CombatAgent
   * Def
     * AttributeDef: AttributeSetDef
-    * AbilitySet: List<CombatAbilitySpec>
+    * AbilitySet: List\<CombatAbilitySpec\>
   * Spec
