@@ -127,8 +127,9 @@ Thus, we will define
     * Spawn Projectile
     * Apply Effect
     * Teleport Player
-* Ability
+* CombatAbility
   * Def
+    * Slot: 0,1,2,3
     * AbilityTags: TagSet
     * GrantedTags: TagSet
     * CancelAbilitiesWithTags: TagSet
@@ -146,5 +147,17 @@ Thus, we will define
   * Spec
     * Cooldown: float
     * CostMagnitude: float
-    * 
+    * handle: int
+    * CooldownRemaining: float
+    * isAvailable: bool
+    * isOnCooldown: bool
+* CombatAbilityKit
+  * BasicAttack: CombatAbilitySpec
+  * CoreAbilities: List<CombatAbilitySpec>
+  * Blessing: CombatAbilitySpec
 ---------------------------------------------
+* CombatAgent
+  * Def
+    * AttributeDef: AttributeSetDef
+    * AbilitySet: List<
+  * Spec
