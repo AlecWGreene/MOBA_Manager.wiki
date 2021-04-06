@@ -159,5 +159,5 @@ Thus, we will define
 * CombatAgent
   * Def
     * AttributeDef: AttributeSetDef
-    * AbilitySet: List<
+    * AbilitySet: List<CombatAbilitySpec>
   * Spec
