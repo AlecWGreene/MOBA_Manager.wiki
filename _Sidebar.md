@@ -1,5 +1,6 @@
 * [Home](https://github.com/AlecWGreene/MOBA_Manager/wiki/Home)
 * [Design]()
 * [Systems](#Overview)
-  * [Combat System]()
-    * [Overview](https://github.com/AlecWGreene/MOBA_Manager/wiki/Combat-System)
+  * [Combat System](https://github.com/AlecWGreene/MOBA_Manager/wiki/Combat-System)
+    * [Overview](https://github.com/AlecWGreene/MOBA_Manager/wiki/Combat-System#Overview)
+    * [Breakdown](https://github.com/AlecWGreene/MOBA_Manager/wiki/Combat-System#Abilities)
