@@ -1,7 +1,7 @@
 # Overview
 
 # Character List
-Count: 22
+Count: 29
 * Achilles
 * Ajax the Great
   * Background: Fought in Trojan war
