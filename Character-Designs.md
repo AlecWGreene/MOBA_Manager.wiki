@@ -1,8 +1,29 @@
 # Overview
 
+# Gods
+
+Each of the big three gods can be appeased to in order to earn a blessing (special long CD ability).
+* Zeus
+  * Electrocute an enemy to deal damage and slow them
+* Hades
+  * After a short channel, teleport to a selected location
+* Poseidon
+  * Apply a heal to all nearby allies
+
 # Character List
 Count: 29
 * Achilles
+  * Background: Great warrior with a weakness in his heel
+  * Design
+    * Archtype:
+    * Durability:
+    * Damage:
+    * Mobility:
+  * Kit
+    * Passive:
+    * Ability1:
+    * Ability2:
+    * Ultimate:
 * Ajax the Great
   * Background: Fought in Trojan war
 * Alecto
