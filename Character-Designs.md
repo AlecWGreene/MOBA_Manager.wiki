@@ -8,6 +8,9 @@ Count: 29
 * Alecto
   * Background: One of the Furies, unceasing one
 * Andromeda
+  * Background: Woman sacrificed to a monster by her parents
+* Ariadne
+  * Background: Helped Theseus escape the maze
 * Atlanta
   * Background: Swift huntress
 * Castor
@@ -28,6 +31,8 @@ Count: 29
   * Background: One of the furies, the jealous one
 * Minos
   * Background: Judge of the dead, greedy king
+* Molpadia
+  * Background: Amazonian warrior who killed Antiope to spare her from Theseus
 * Odysseus
 * Orpheus
 * Pandora
